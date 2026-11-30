@@ -120,3 +120,13 @@ apartmani Sokobanja
 apartmani Divčibare
 apartmani Banja Vrujci
 apartmani Srebrno jezero
+apartmani Zlatar
+apartmani Kopaonik (bez sajta)
+apartmani Tara
+apartmani Mokra Gora (bez sajta)
+apartmani Kaluđerske bare (bez sajta)
+apartmani Perućac (bez sajta)
+apartmani Bajina Bašta (bez sajta)
+apartmani Vrdnik
+apartmani Palić (bez sajta)
+apartmani Niška Banja (bez sajta)
