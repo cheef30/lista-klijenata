@@ -130,3 +130,6 @@ apartmani Bajina Bašta (bez sajta)
 apartmani Vrdnik
 apartmani Palić (bez sajta)
 apartmani Niška Banja (bez sajta)
+apartmani Kopaonik (bez sajta)
+apartmani Tara 2 (bez sajta)
+apartmani Mokra Gora 2 (bez sajta)
