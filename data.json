@@ -3720,6 +3720,26 @@
 "id": 186
 },
 {
+"n": "Bajka",
+"grad": "Stara planina",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "066000016",
+"ig": "",
+"sent": "1.12",
+"note": "1.12 odgovorili: hvala, javiće se ako budu zainteresovani.",
+"site": "facebook: da",
+"rt": 4.8,
+"rev": 473,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Bajka“ na Google mapama, 4,8 sa čak 473 recenzije, a gosti pišu da su domaćini izuzetno gostoljubivi, a cene pristupačne.\n\nJedna stvar vas verovatno košta gostiju: kao vaš sajt na Google mapama stoji samo Facebook profil. Tamo gost teško nađe cene i slobodne termine, a mnogi Facebook ni nemaju, pa odu na Booking. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 187
+},
+{
 "n": "Atrijum",
 "grad": "Kladovo",
 "zona": "Ostatak Srbije",
@@ -3737,7 +3757,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 187
+"id": 188
 },
 {
 "n": "Atrijum Apartmani",
@@ -3757,7 +3777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 188
+"id": 189
 },
 {
 "n": "Sala Gavrilović",
@@ -3777,7 +3797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 189
+"id": 190
 },
 {
 "n": "Resavsko Etno Selo",
@@ -3797,7 +3817,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 190
+"id": 191
 },
 {
 "n": "Svečana sala Amfora",
@@ -3817,7 +3837,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 191
+"id": 192
 },
 {
 "n": "Prenoćište Panorama",
@@ -3837,7 +3857,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 192
+"id": 193
 },
 {
 "n": "Miško automobili",
@@ -3857,7 +3877,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 193
+"id": 194
 },
 {
 "n": "Apartmani Milev",
@@ -3877,7 +3897,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 194
+"id": 195
 },
 {
 "n": "Events Center Anđela",
@@ -3897,7 +3917,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 195
+"id": 196
 },
 {
 "n": "Konaci Staro selo Sirogojno",
@@ -3917,7 +3937,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 196
+"id": 197
 },
 {
 "n": "Vila Boska",
@@ -3937,7 +3957,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 197
+"id": 198
 },
 {
 "n": "Etno domaćinstvo Kutlačić",
@@ -3957,7 +3977,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 198
+"id": 199
 },
 {
 "n": "Sala Conty",
@@ -3977,7 +3997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 199
+"id": 200
 },
 {
 "n": "Vila Almax",
@@ -3997,7 +4017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 200
+"id": 201
 },
 {
 "n": "Svečana sala Harmonija",
@@ -4017,7 +4037,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 201
+"id": 202
 },
 {
 "n": "Sobe Srebrno Jezero",
@@ -4037,7 +4057,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 202
+"id": 203
 },
 {
 "n": "Apartmani ROSHU",
@@ -4057,7 +4077,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 203
+"id": 204
 },
 {
 "n": "Stara Krčma",
@@ -4077,7 +4097,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 204
+"id": 205
 },
 {
 "n": "3 Platana sobe",
@@ -4097,7 +4117,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 205
+"id": 206
 },
 {
 "n": "Apartmani Banja SPA",
@@ -4117,7 +4137,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 206
+"id": 207
 },
 {
 "n": "Vila Babin Zub",
@@ -4137,7 +4157,7 @@
 "kanal": "Viber (ručno)",
 "tura": 4,
 "subj": "",
-"id": 207
+"id": 208
 },
 {
 "n": "Sala Soalesa",
@@ -4157,7 +4177,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 208
+"id": 209
 },
 {
 "n": "Apartmani Ranđelović",
@@ -4177,7 +4197,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 209
+"id": 210
 },
 {
 "n": "Vila Graf",
@@ -4197,7 +4217,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 210
+"id": 211
 },
 {
 "n": "Svečana sala Euforija",
@@ -4217,7 +4237,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 211
+"id": 212
 },
 {
 "n": "Apartments Light",
@@ -4237,7 +4257,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 212
+"id": 213
+},
+{
+"n": "Vila Marković-a",
+"grad": "Sokobanja",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "062255063",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 4.9,
+"rev": 200,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Vila Marković-a“ na Google mapama, 4,9 sa čak 200 recenzija, što je retko dobar rezultat.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 214
 },
 {
 "n": "SM Apartments Kopaonik",
@@ -4257,7 +4297,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 213
+"id": 215
 },
 {
 "n": "Vila Saturea",
@@ -4277,7 +4317,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 214
+"id": 216
 },
 {
 "n": "Apartman DivchyDream",
@@ -4297,7 +4337,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 215
+"id": 217
 },
 {
 "n": "Tera Nova",
@@ -4317,7 +4357,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 216
+"id": 218
 },
 {
 "n": "Vila Greta",
@@ -4337,7 +4377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 217
+"id": 219
 },
 {
 "n": "Mladenović apartmani",
@@ -4357,7 +4397,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 218
+"id": 220
 },
 {
 "n": "Auto Niš",
@@ -4377,7 +4417,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 219
+"id": 221
 },
 {
 "n": "Vila Kovilje",
@@ -4397,7 +4437,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 220
+"id": 222
 },
 {
 "n": "Villa Sunset",
@@ -4417,7 +4457,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 221
+"id": 223
 },
 {
 "n": "Simića ćoše",
@@ -4437,7 +4477,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 222
+"id": 224
 },
 {
 "n": "Exit Labirint",
@@ -4457,7 +4497,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 223
+"id": 225
 },
 {
 "n": "MB Story",
@@ -4477,7 +4517,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 224
+"id": 226
 },
 {
 "n": "Exkluziv",
@@ -4497,7 +4537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 225
+"id": 227
 },
 {
 "n": "Apartmani Tika",
@@ -4517,7 +4557,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 226
+"id": 228
+},
+{
+"n": "Apartmani Novak",
+"grad": "Srebrno jezero",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0607214133",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": "booking: da",
+"rt": 4.6,
+"rev": 146,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Novak“ na Google mapama, 4,6 sa čak 146 recenzija, sa senicom i dvorištem za odmor.\n\nJedna stvar vas verovatno košta gostiju: kao vaš sajt na Google mapama stoji Booking. Gost koji je već našao baš vas klikne i rezerviše preko Bookinga, pa vi platite oko 15% provizije i na tog gosta.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 229
 },
 {
 "n": "Enigma",
@@ -4537,7 +4597,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 227
+"id": 230
 },
 {
 "n": "Sala Glamur",
@@ -4557,7 +4617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 228
+"id": 231
 },
 {
 "n": "Moderna kuća VIP",
@@ -4577,7 +4637,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 229
+"id": 232
+},
+{
+"n": "Staroplaninski apartmani",
+"grad": "Stara planina",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0652352305",
+"ig": "",
+"sent": "",
+"note": "nema WhatsApp",
+"site": ": da",
+"rt": 4.6,
+"rev": 139,
+"p": "A",
+"msg": "",
+"email": "",
+"kanal": "Viber",
+"tura": 4,
+"subj": "",
+"id": 233
 },
 {
 "n": "Apartmani Divčibare Repić",
@@ -4597,7 +4677,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 230
+"id": 234
 },
 {
 "n": "Sobe Ava",
@@ -4617,7 +4697,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 231
+"id": 235
 },
 {
 "n": "Gajić Automobili",
@@ -4637,7 +4717,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 232
+"id": 236
 },
 {
 "n": "Apartmani Laguna",
@@ -4657,7 +4737,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 233
+"id": 237
 },
 {
 "n": "Sani apartman",
@@ -4677,7 +4757,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 234
+"id": 238
+},
+{
+"n": "Sun and River Apartments",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0616325736",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": "booking: da",
+"rt": 4.9,
+"rev": 125,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Sun and River Apartments“ na Google mapama, 4,9 sa 125 recenzija, a gosti pišu da je apartman čist i udoban, na 30 metara od obale Dunava.\n\nJedna stvar vas verovatno košta gostiju: kao vaš sajt na Google mapama stoji Booking. Gost koji je već našao baš vas klikne i rezerviše preko Bookinga, pa vi platite oko 15% provizije i na tog gosta.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 239
 },
 {
 "n": "ViP Rooms 026",
@@ -4697,7 +4797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 235
+"id": 240
 },
 {
 "n": "Domaćinstvo Bakić",
@@ -4717,7 +4817,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 236
+"id": 241
 },
 {
 "n": "Apartmani Maslačak",
@@ -4737,7 +4837,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 237
+"id": 242
 },
 {
 "n": "Vila kod Dila",
@@ -4757,7 +4857,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 238
+"id": 243
 },
 {
 "n": "Etno domaćinstvo Milenković",
@@ -4777,7 +4877,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 239
+"id": 244
 },
 {
 "n": "Komarnici i Roletne Ivan",
@@ -4797,7 +4897,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 240
+"id": 245
 },
 {
 "n": "Apartmani Nikodijević",
@@ -4817,7 +4917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 241
+"id": 246
 },
 {
 "n": "Crystal Event",
@@ -4837,7 +4937,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 242
+"id": 247
 },
 {
 "n": "Vila Iva",
@@ -4857,7 +4957,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 243
+"id": 248
 },
 {
 "n": "Belvedere svečana sala",
@@ -4877,7 +4977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 244
+"id": 249
 },
 {
 "n": "Vila Anna",
@@ -4897,7 +4997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 245
+"id": 250
 },
 {
 "n": "Vila Vrh",
@@ -4917,7 +5017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 246
+"id": 251
 },
 {
 "n": "Smeštaj MM Marić",
@@ -4937,7 +5037,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 247
+"id": 252
+},
+{
+"n": "Apartmani Dedine",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0600678378",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 4.7,
+"rev": 113,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Dedine“ na Google mapama, 4,7 sa 113 recenzija, sa drvenim kućicama i pogledom na Dunav.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 253
 },
 {
 "n": "Auto Maki",
@@ -4957,7 +5077,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 248
+"id": 254
 },
 {
 "n": "Guest House Keserović",
@@ -4977,7 +5097,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 249
+"id": 255
 },
 {
 "n": "Apartmani Stanković",
@@ -4997,7 +5117,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 250
+"id": 256
 },
 {
 "n": "Apartmani Biser",
@@ -5017,7 +5137,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 251
+"id": 257
 },
 {
 "n": "Smiley Divčibare",
@@ -5037,7 +5157,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 252
+"id": 258
 },
 {
 "n": "Taj Auto",
@@ -5057,7 +5177,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 253
+"id": 259
 },
 {
 "n": "Apartments Mira",
@@ -5077,7 +5197,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 254
+"id": 260
 },
 {
 "n": "Apartments Bogdanović",
@@ -5097,7 +5217,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 255
+"id": 261
 },
 {
 "n": "Apartmani Srebrna Nit",
@@ -5117,7 +5237,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 256
+"id": 262
 },
 {
 "n": "Sobe Gajić",
@@ -5137,7 +5257,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 257
+"id": 263
 },
 {
 "n": "International Inn",
@@ -5157,7 +5277,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 258
+"id": 264
 },
 {
 "n": "Vila Kraljica",
@@ -5177,7 +5297,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 259
+"id": 265
 },
 {
 "n": "Glamur Event Hall",
@@ -5197,7 +5317,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 260
+"id": 266
 },
 {
 "n": "Vila Sun",
@@ -5217,7 +5337,27 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 261
+"id": 267
+},
+{
+"n": "Apartmani Vera Vinci",
+"grad": "Vinci",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "063220164",
+"ig": "",
+"sent": "1.12",
+"note": "slika otišla kao nalepnica posle teksta",
+"site": ": da",
+"rt": 4.9,
+"rev": 97,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Vera Vinci“ na Google mapama, 4,9 sa 97 recenzija, a gosti pišu da su domaćini ljubazni i uslužni, a dvorište idealno za odmor.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 268
 },
 {
 "n": "Svečana sala Kitog",
@@ -5237,7 +5377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 262
+"id": 269
 },
 {
 "n": "Auto Centar Filipović",
@@ -5257,7 +5397,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 263
+"id": 270
 },
 {
 "n": "Karta Grada",
@@ -5277,7 +5417,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 264
+"id": 271
 },
 {
 "n": "Srećni ljudi",
@@ -5297,7 +5437,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 265
+"id": 272
 },
 {
 "n": "Auto plac Manager",
@@ -5317,7 +5457,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 266
+"id": 273
 },
 {
 "n": "Vila Bajka",
@@ -5337,7 +5477,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 267
+"id": 274
+},
+{
+"n": "Vila Mika",
+"grad": "Stara planina",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0638053736",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 4.8,
+"rev": 86,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Vila Mika“ na Google mapama, 4,8 sa 86 recenzija, a gosti pišu da su domaćini divni, a domaća kuhinja fantastična.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 275
 },
 {
 "n": "Planinska kuća Jelka",
@@ -5357,7 +5517,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 268
+"id": 276
 },
 {
 "n": "Apartmani Viktorija",
@@ -5377,7 +5537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 269
+"id": 277
 },
 {
 "n": "Apartmani Sredojević",
@@ -5397,7 +5557,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 270
+"id": 278
 },
 {
 "n": "Apartmani SLEEP&JOY",
@@ -5417,7 +5577,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 271
+"id": 279
 },
 {
 "n": "Vila Zorica",
@@ -5437,7 +5597,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 272
+"id": 280
 },
 {
 "n": "Garni Hotel H2O",
@@ -5457,7 +5617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 273
+"id": 281
 },
 {
 "n": "Apartman Mateja",
@@ -5477,7 +5637,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 274
+"id": 282
 },
 {
 "n": "Apartments Borove noći",
@@ -5497,7 +5657,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 275
+"id": 283
+},
+{
+"n": "Apartmani Zeleno Srce",
+"grad": "Sokobanja",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "063420336",
+"ig": "",
+"sent": "",
+"note": "nema WhatsApp",
+"site": ": da",
+"rt": 4.8,
+"rev": 77,
+"p": "A",
+"msg": "",
+"email": "",
+"kanal": "Viber",
+"tura": 4,
+"subj": "",
+"id": 284
 },
 {
 "n": "Svečana sala Velvet",
@@ -5517,7 +5697,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 276
+"id": 285
 },
 {
 "n": "Apartmani Eli sa dvorištem",
@@ -5537,7 +5717,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 277
+"id": 286
 },
 {
 "n": "JTP Apartmani",
@@ -5557,7 +5737,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 278
+"id": 287
 },
 {
 "n": "AquaLux Apartmani",
@@ -5577,7 +5757,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 279
+"id": 288
 },
 {
 "n": "Kuća za odmor Radovanović",
@@ -5597,7 +5777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 280
+"id": 289
 },
 {
 "n": "Sala Lux Rano Jutro",
@@ -5617,7 +5797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 281
+"id": 290
 },
 {
 "n": "Brvnare Spasić",
@@ -5637,7 +5817,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 282
+"id": 291
 },
 {
 "n": "Apartmani Mališevac",
@@ -5657,7 +5837,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 283
+"id": 292
 },
 {
 "n": "Apartmani Srebrna obala",
@@ -5677,7 +5857,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 284
+"id": 293
+},
+{
+"n": "Apartmani Nina",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0600639632",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 5.0,
+"rev": 74,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Nina“ na Google mapama, čista petica sa 74 recenzije.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 294
 },
 {
 "n": "Apartment BB",
@@ -5697,7 +5897,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 285
+"id": 295
 },
 {
 "n": "Planinska kuća Rašo",
@@ -5717,7 +5917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 286
+"id": 296
 },
 {
 "n": "Apartmani Malešević",
@@ -5737,7 +5937,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 287
+"id": 297
 },
 {
 "n": "Apartmani ALFA Ljiljana",
@@ -5757,7 +5957,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 288
+"id": 298
 },
 {
 "n": "Apartmani Jančić",
@@ -5777,7 +5977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 289
+"id": 299
 },
 {
 "n": "Mali automobili",
@@ -5797,7 +5997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 290
+"id": 300
 },
 {
 "n": "Filigran",
@@ -5817,7 +6017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 291
+"id": 301
 },
 {
 "n": "In Auto Team",
@@ -5837,7 +6037,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 292
+"id": 302
 },
 {
 "n": "Sala Ružić",
@@ -5857,7 +6057,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 293
+"id": 303
+},
+{
+"n": "Apartmani Đorđević",
+"grad": "Sokobanja",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0658830799",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 4.9,
+"rev": 67,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Đorđević“ na Google mapama, 4,9 sa 67 recenzija, sa terasom i pogledom na Sokobanju.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 304
 },
 {
 "n": "Central Auto Group",
@@ -5877,7 +6097,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 294
+"id": 305
 },
 {
 "n": "Planinski kutak Tara",
@@ -5897,7 +6117,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 295
+"id": 306
 },
 {
 "n": "Rubik Automobili",
@@ -5917,7 +6137,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 296
+"id": 307
 },
 {
 "n": "Vila Vidikovac",
@@ -5937,7 +6157,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 297
+"id": 308
 },
 {
 "n": "Aria apartmani",
@@ -5957,7 +6177,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 298
+"id": 309
 },
 {
 "n": "Apartmani Grgurević",
@@ -5977,7 +6197,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 299
+"id": 310
 },
 {
 "n": "Apartmani M&M Divčibare",
@@ -5997,7 +6217,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 300
+"id": 311
 },
 {
 "n": "Lombardia Automobili",
@@ -6017,7 +6237,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 301
+"id": 312
 },
 {
 "n": "Apartmani Krčmar",
@@ -6037,7 +6257,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 302
+"id": 313
 },
 {
 "n": "Vila Jovanović",
@@ -6057,7 +6277,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 303
+"id": 314
 },
 {
 "n": "Apartman Magija",
@@ -6077,7 +6297,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 304
+"id": 315
 },
 {
 "n": "Sala Hilston",
@@ -6097,7 +6317,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 305
+"id": 316
 },
 {
 "n": "Apartmani Neven",
@@ -6117,7 +6337,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 306
+"id": 317
 },
 {
 "n": "APEX auto",
@@ -6137,7 +6357,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 307
+"id": 318
 },
 {
 "n": "Vila Popović",
@@ -6157,7 +6377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 308
+"id": 319
 },
 {
 "n": "MR Auto",
@@ -6177,7 +6397,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 309
+"id": 320
 },
 {
 "n": "Carlo Cars",
@@ -6197,7 +6417,27 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 310
+"id": 321
+},
+{
+"n": "Vila Mišljenović",
+"grad": "Sokobanja",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0611120942",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": "facebook: da",
+"rt": 4.6,
+"rev": 56,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Vila Mišljenović“ na Google mapama, 4,6 sa 56 recenzija, sa svetlim i prostranim apartmanima.\n\nJedna stvar vas verovatno košta gostiju: kao vaš sajt na Google mapama stoji samo Facebook profil. Tamo gost teško nađe cene i slobodne termine, a mnogi Facebook ni nemaju, pa odu na Booking. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 322
 },
 {
 "n": "Pleasure SPA Apartment",
@@ -6217,7 +6457,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 311
+"id": 323
 },
 {
 "n": "Apartman Barka",
@@ -6237,7 +6477,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 312
+"id": 324
 },
 {
 "n": "Inauto 32",
@@ -6257,7 +6497,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 313
+"id": 325
 },
 {
 "n": "SV Motors",
@@ -6277,7 +6517,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 314
+"id": 326
 },
 {
 "n": "Apartmani Stanojević",
@@ -6297,7 +6537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 315
+"id": 327
 },
 {
 "n": "Brvnara Ljubomir",
@@ -6317,7 +6557,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 316
+"id": 328
 },
 {
 "n": "Vila Maša",
@@ -6337,7 +6577,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 317
+"id": 329
 },
 {
 "n": "House of Surprise",
@@ -6357,7 +6597,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 318
+"id": 330
 },
 {
 "n": "ACM motors",
@@ -6377,7 +6617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 319
+"id": 331
 },
 {
 "n": "Villa MP Banstol",
@@ -6397,7 +6637,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 320
+"id": 332
 },
 {
 "n": "Vila Iskra",
@@ -6417,7 +6657,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 321
+"id": 333
 },
 {
 "n": "Apartmani Matiks",
@@ -6437,7 +6677,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 322
+"id": 334
 },
 {
 "n": "Stara kuća apartman",
@@ -6457,7 +6697,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 323
+"id": 335
 },
 {
 "n": "Arielove kolibe",
@@ -6477,7 +6717,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 324
+"id": 336
 },
 {
 "n": "Everest Automobili",
@@ -6497,7 +6737,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 325
+"id": 337
 },
 {
 "n": "Fine Cars",
@@ -6517,7 +6757,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 326
+"id": 338
 },
 {
 "n": "Žeki Auto",
@@ -6537,7 +6777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 327
+"id": 339
 },
 {
 "n": "Planinska kuća Stašević",
@@ -6557,7 +6797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 328
+"id": 340
 },
 {
 "n": "Vikendica Milovanović",
@@ -6577,7 +6817,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 329
+"id": 341
 },
 {
 "n": "Apartmani D&S",
@@ -6597,7 +6837,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 330
+"id": 342
 },
 {
 "n": "Apartman Bajka",
@@ -6617,7 +6857,47 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 331
+"id": 343
+},
+{
+"n": "Vila Maja",
+"grad": "Sokobanja",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0668883435",
+"ig": "",
+"sent": "",
+"note": "nema WhatsApp",
+"site": ": da",
+"rt": 4.8,
+"rev": 51,
+"p": "A",
+"msg": "",
+"email": "",
+"kanal": "Viber",
+"tura": 4,
+"subj": "",
+"id": 344
+},
+{
+"n": "Blue Lagoon Apartments",
+"grad": "Stara planina",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0637543555",
+"ig": "",
+"sent": "",
+"note": "nema WhatsApp",
+"site": ": da",
+"rt": 4.8,
+"rev": 51,
+"p": "A",
+"msg": "",
+"email": "",
+"kanal": "Viber",
+"tura": 4,
+"subj": "",
+"id": 345
 },
 {
 "n": "Apartmani Grujić",
@@ -6637,7 +6917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 332
+"id": 346
 },
 {
 "n": "Apartmani Sunčani Breg",
@@ -6657,7 +6937,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 333
+"id": 347
 },
 {
 "n": "Auto plac Trošarina",
@@ -6677,7 +6957,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 334
+"id": 348
 },
 {
 "n": "Vila Tarnik",
@@ -6697,7 +6977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 335
+"id": 349
 },
 {
 "n": "Holland Cars",
@@ -6717,7 +6997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 336
+"id": 350
 },
 {
 "n": "Planinska kuća Nemanja",
@@ -6737,7 +7017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 337
+"id": 351
 },
 {
 "n": "Premija PVC Stolarija",
@@ -6757,7 +7037,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 338
+"id": 352
 },
 {
 "n": "Apartments DM",
@@ -6777,7 +7057,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 339
+"id": 353
 },
 {
 "n": "L&N Apartmani",
@@ -6797,7 +7077,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 340
+"id": 354
 },
 {
 "n": "Apartman Ostojić",
@@ -6817,7 +7097,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 341
+"id": 355
 },
 {
 "n": "Dušanov konak",
@@ -6837,7 +7117,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 342
+"id": 356
 },
 {
 "n": "Apartmani Zeleni Meda",
@@ -6857,7 +7137,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 343
+"id": 357
 },
 {
 "n": "Brvnara Sunset",
@@ -6877,7 +7157,47 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 344
+"id": 358
+},
+{
+"n": "Apartmani Đorić",
+"grad": "Stara planina",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0698296149",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 5.0,
+"rev": 47,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Đorić“ na Google mapama, čista petica sa 47 recenzija, a gosti pišu da su domaćini divni i da se kod vas osećaju kao kod kuće.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 359
+},
+{
+"n": "Apartmani Porto",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0631983626",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 5.0,
+"rev": 47,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Porto“ na Google mapama, čista petica sa 47 recenzija, sa pogledom na Dunav.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 360
 },
 {
 "n": "Vikendica Nina",
@@ -6897,7 +7217,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 345
+"id": 361
 },
 {
 "n": "Brvnara Zlatiborka",
@@ -6917,7 +7237,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 346
+"id": 362
 },
 {
 "n": "Apartman Bogojević",
@@ -6937,7 +7257,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 347
+"id": 363
 },
 {
 "n": "Apartmani Bahus",
@@ -6957,7 +7277,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 348
+"id": 364
+},
+{
+"n": "Villa Bella",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0637421343",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 4.7,
+"rev": 46,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Villa Bella“ na Google mapama, 4,7 sa 46 recenzija, sa modernim i lepo opremljenim apartmanima.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 365
 },
 {
 "n": "Imperia S",
@@ -6977,7 +7317,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 349
+"id": 366
 },
 {
 "n": "Vikendica Bajka",
@@ -6997,7 +7337,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 350
+"id": 367
 },
 {
 "n": "Corso Residence",
@@ -7017,7 +7357,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 351
+"id": 368
 },
 {
 "n": "Apartmani Bojana",
@@ -7037,7 +7377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 352
+"id": 369
 },
 {
 "n": "Mašine kolibe",
@@ -7057,7 +7397,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 353
+"id": 370
 },
 {
 "n": "Apartmani Krstić",
@@ -7077,7 +7417,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 354
+"id": 371
 },
 {
 "n": "Apartmani Dragan-na Kopaonik",
@@ -7097,7 +7437,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 355
+"id": 372
 },
 {
 "n": "Apartmani Nataly M",
@@ -7117,7 +7457,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 356
+"id": 373
 },
 {
 "n": "Auto Pepe",
@@ -7137,7 +7477,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 357
+"id": 374
 },
 {
 "n": "Green panorama Vrdnik",
@@ -7157,7 +7497,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 358
+"id": 375
+},
+{
+"n": "Apartmani Mihajlović (Golubac)",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0600678211",
+"ig": "",
+"sent": "1.12",
+"note": "",
+"site": ": da",
+"rt": 5.0,
+"rev": 42,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Apartmani Mihajlović“ na Google mapama, čista petica sa 42 recenzije.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 376
 },
 {
 "n": "Apartmani City Negotin",
@@ -7177,7 +7537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 359
+"id": 377
 },
 {
 "n": "Apartmani Soko S",
@@ -7197,7 +7557,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 360
+"id": 378
 },
 {
 "n": "Vila Šišarka",
@@ -7217,7 +7577,27 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 361
+"id": 379
+},
+{
+"n": "Relax Residence Golubac",
+"grad": "Golubac",
+"zona": "Ostatak Srbije",
+"cat": "Smeštaj",
+"tel": "0631045516",
+"ig": "",
+"sent": "1.12",
+"note": "slika otišla kao nalepnica posle teksta",
+"site": ": da",
+"rt": 5.0,
+"rev": 41,
+"p": "A",
+"msg": "Dobar dan! 🙂\n\nVideo sam vaš smeštaj „Relax Residence Golubac“ na Google mapama, čista petica sa 41 recenzijom, a gosti pišu da je sve moderno, čisto i uređeno sa puno stila, uz pogled na Dunav.\n\nJedna stvar vas verovatno košta gostiju: na Google mapama nemate svoj sajt. Gost koji vas nađe vidi samo par slika i broj telefona, a za cene, sobe i slobodne termine ode na Booking ili kod nekog ko ima sajt. A svaka rezervacija preko Bookinga vas košta oko 15% provizije.\n\nRešenje je vaš sajt: gost vidi samo vaš smeštaj, slike i cene i zove vas direktno, bez provizije. Od vaših fotografija sam napravio predlog, šaljem ga na slici.\n\nAko vam se dopada, napravim vam pravi sajt na probu. Bez ikakve obaveze, ništa ne plaćate dok vam se ne svidi.\n\nStefan",
+"email": "",
+"kanal": "WhatsApp Business",
+"tura": 4,
+"subj": "",
+"id": 380
 },
 {
 "n": "Auto Bata",
@@ -7237,7 +7617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 362
+"id": 381
 },
 {
 "n": "Green View Tara",
@@ -7257,7 +7637,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 363
+"id": 382
 },
 {
 "n": "Apartmani Nina S",
@@ -7277,7 +7657,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 364
+"id": 383
 },
 {
 "n": "Aleksa automobili",
@@ -7297,7 +7677,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 365
+"id": 384
 },
 {
 "n": "Svečana sala Lasta",
@@ -7317,7 +7697,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 366
+"id": 385
 },
 {
 "n": "Sala Residence M",
@@ -7337,7 +7717,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 367
+"id": 386
 },
 {
 "n": "Zlatibor M-apartman",
@@ -7357,7 +7737,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 368
+"id": 387
 },
 {
 "n": "Apartmani Nataša",
@@ -7377,7 +7757,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 369
+"id": 388
 },
 {
 "n": "Siki",
@@ -7397,7 +7777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 370
+"id": 389
 },
 {
 "n": "Apartmani Vesela",
@@ -7417,7 +7797,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 371
+"id": 390
 },
 {
 "n": "Apartman Drena",
@@ -7437,7 +7817,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 372
+"id": 391
 },
 {
 "n": "Apartmani 4REST Tara",
@@ -7457,7 +7837,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 373
+"id": 392
 },
 {
 "n": "Apartman VEDRA",
@@ -7477,7 +7857,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 374
+"id": 393
 },
 {
 "n": "PSC Motortrade",
@@ -7497,7 +7877,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 375
+"id": 394
 },
 {
 "n": "Auto Prle",
@@ -7517,7 +7897,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 376
+"id": 395
 },
 {
 "n": "Nora Event Centar",
@@ -7537,7 +7917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 377
+"id": 396
 },
 {
 "n": "Select Lux Apartments",
@@ -7557,7 +7937,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 378
+"id": 397
 },
 {
 "n": "Apartmani Kruna",
@@ -7577,7 +7957,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 379
+"id": 398
 },
 {
 "n": "Kod Nas",
@@ -7597,7 +7977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 380
+"id": 399
 },
 {
 "n": "Beli Bor Zlatibor",
@@ -7617,7 +7997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 381
+"id": 400
 },
 {
 "n": "Apartmani Stojčić",
@@ -7637,7 +8017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 382
+"id": 401
 },
 {
 "n": "Divota Divčibare",
@@ -7657,7 +8037,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 383
+"id": 402
 },
 {
 "n": "Apartmani Oko",
@@ -7677,7 +8057,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 384
+"id": 403
 },
 {
 "n": "MB Apartman Tara",
@@ -7697,7 +8077,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 385
+"id": 404
 },
 {
 "n": "Sobe Kuzmanović",
@@ -7717,7 +8097,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 386
+"id": 405
 },
 {
 "n": "Vila Tijana",
@@ -7737,7 +8117,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 387
+"id": 406
 },
 {
 "n": "Simić Apartmani Tara",
@@ -7757,7 +8137,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 388
+"id": 407
 },
 {
 "n": "Hills apartmani",
@@ -7777,7 +8157,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 389
+"id": 408
 },
 {
 "n": "Vukmanov automobili",
@@ -7797,7 +8177,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 390
+"id": 409
 },
 {
 "n": "Drinski konak",
@@ -7817,7 +8197,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 391
+"id": 410
 },
 {
 "n": "Apartmani Milekić",
@@ -7837,7 +8217,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 392
+"id": 411
 },
 {
 "n": "Sala Adut",
@@ -7857,7 +8237,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 393
+"id": 412
 },
 {
 "n": "Ivin Gaj",
@@ -7877,7 +8257,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 394
+"id": 413
 },
 {
 "n": "Apartment 12-9",
@@ -7897,7 +8277,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 395
+"id": 414
 },
 {
 "n": "Apartmani Perić",
@@ -7917,7 +8297,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 396
+"id": 415
 },
 {
 "n": "AnRo apartmani",
@@ -7937,7 +8317,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 397
+"id": 416
 },
 {
 "n": "Art Studio Apartment",
@@ -7957,7 +8337,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 398
+"id": 417
 },
 {
 "n": "MassAuto021",
@@ -7977,7 +8357,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 399
+"id": 418
 },
 {
 "n": "Smeštaj Stojković",
@@ -7997,7 +8377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 400
+"id": 419
 },
 {
 "n": "Apartmani Sara",
@@ -8017,7 +8397,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 401
+"id": 420
 },
 {
 "n": "SD Auto",
@@ -8037,7 +8417,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 402
+"id": 421
 },
 {
 "n": "Event Poleto",
@@ -8057,7 +8437,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 403
+"id": 422
 },
 {
 "n": "Vila Bogdanović",
@@ -8077,7 +8457,7 @@
 "kanal": "Viber (ručno)",
 "tura": 4,
 "subj": "",
-"id": 404
+"id": 423
 },
 {
 "n": "Masha Apartment",
@@ -8097,7 +8477,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 405
+"id": 424
 },
 {
 "n": "Brvnare Golo Brdo",
@@ -8117,7 +8497,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 406
+"id": 425
 },
 {
 "n": "Planinska kuća Petar Pan",
@@ -8137,7 +8517,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 407
+"id": 426
 },
 {
 "n": "Rolo 011",
@@ -8157,7 +8537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 408
+"id": 427
 },
 {
 "n": "Lux Apartmani Novi Park",
@@ -8177,7 +8557,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 409
+"id": 428
 },
 {
 "n": "Grage Lux",
@@ -8197,7 +8577,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 410
+"id": 429
 },
 {
 "n": "Planinska kuća Đorđević",
@@ -8217,7 +8597,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 411
+"id": 430
 },
 {
 "n": "Sala za proslave Brestovo",
@@ -8237,7 +8617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 412
+"id": 431
 },
 {
 "n": "MB Apartmani",
@@ -8257,7 +8637,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 413
+"id": 432
 },
 {
 "n": "Bakina kuća",
@@ -8277,7 +8657,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 414
+"id": 433
 },
 {
 "n": "MB Apartmani Kopaonik",
@@ -8297,7 +8677,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 415
+"id": 434
 },
 {
 "n": "Tarska kućica",
@@ -8317,7 +8697,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 416
+"id": 435
 },
 {
 "n": "Planinska kuća Petrović",
@@ -8337,7 +8717,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 417
+"id": 436
 },
 {
 "n": "Planinska kuća Talija",
@@ -8357,7 +8737,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 418
+"id": 437
 },
 {
 "n": "Smeštaj Miljković",
@@ -8377,7 +8757,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 419
+"id": 438
 },
 {
 "n": "Vrleti Tare",
@@ -8397,7 +8777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 420
+"id": 439
 },
 {
 "n": "Planinska kuća Košuta",
@@ -8417,7 +8797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 421
+"id": 440
 },
 {
 "n": "Apartman Rajski san",
@@ -8437,7 +8817,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 422
+"id": 441
 },
 {
 "n": "Apartmani Krivokuća",
@@ -8457,7 +8837,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 423
+"id": 442
 },
 {
 "n": "Apartmani My Way",
@@ -8477,7 +8857,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 424
+"id": 443
 },
 {
 "n": "Smeštaj Milojević",
@@ -8497,7 +8877,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 425
+"id": 444
 },
 {
 "n": "Apartmani Dve lipe",
@@ -8517,7 +8897,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 426
+"id": 445
 },
 {
 "n": "Vila Sunce",
@@ -8537,7 +8917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 427
+"id": 446
 },
 {
 "n": "Top Speed Auto",
@@ -8557,7 +8937,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 428
+"id": 447
 },
 {
 "n": "Luca Cars",
@@ -8577,7 +8957,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 429
+"id": 448
 },
 {
 "n": "Apartman Serdar",
@@ -8597,7 +8977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 430
+"id": 449
 },
 {
 "n": "Inbus Popravka PVC stolarije",
@@ -8617,7 +8997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 431
+"id": 450
 },
 {
 "n": "GM Motors Team",
@@ -8637,7 +9017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 432
+"id": 451
 },
 {
 "n": "In Trento Auto",
@@ -8657,7 +9037,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 433
+"id": 452
 },
 {
 "n": "Vikendice Kutlešić",
@@ -8677,7 +9057,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 434
+"id": 453
 },
 {
 "n": "Apartman Ljiljana",
@@ -8697,7 +9077,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 435
+"id": 454
 },
 {
 "n": "NIKI HILL",
@@ -8717,7 +9097,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 436
+"id": 455
 },
 {
 "n": "Apartmani Vila Ana",
@@ -8737,7 +9117,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 437
+"id": 456
 },
 {
 "n": "Planinska kuća Srna",
@@ -8757,7 +9137,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 438
+"id": 457
 },
 {
 "n": "Apartmani Angelina",
@@ -8777,7 +9157,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 439
+"id": 458
 },
 {
 "n": "Apartment 67",
@@ -8797,7 +9177,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 440
+"id": 459
 },
 {
 "n": "Smeštaj Filipović",
@@ -8817,7 +9197,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 441
+"id": 460
 },
 {
 "n": "Apartman Velojić",
@@ -8837,7 +9217,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 442
+"id": 461
 },
 {
 "n": "Apartmani Pakić",
@@ -8857,7 +9237,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 443
+"id": 462
 },
 {
 "n": "Stan na dan IM",
@@ -8877,7 +9257,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 444
+"id": 463
 },
 {
 "n": "Vila MIJA",
@@ -8897,7 +9277,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 445
+"id": 464
 },
 {
 "n": "Apartman Dragana",
@@ -8917,7 +9297,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 446
+"id": 465
 },
 {
 "n": "Top Motors",
@@ -8937,7 +9317,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 447
+"id": 466
 },
 {
 "n": "Mič Doče",
@@ -8957,7 +9337,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 448
+"id": 467
 },
 {
 "n": "Apartmani Jasminka",
@@ -8977,7 +9357,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 449
+"id": 468
 },
 {
 "n": "Brvnara Zimogor",
@@ -8997,7 +9377,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 450
+"id": 469
 },
 {
 "n": "Apartman Milmari N-20",
@@ -9017,7 +9397,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 451
+"id": 470
 },
 {
 "n": "Apartmani Glavinić",
@@ -9037,7 +9417,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 452
+"id": 471
 },
 {
 "n": "Apartman Vorteks",
@@ -9057,7 +9437,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 453
+"id": 472
 },
 {
 "n": "Tauroll roletne i komarnici",
@@ -9077,7 +9457,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 454
+"id": 473
 },
 {
 "n": "Apartman Bela idila",
@@ -9097,7 +9477,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 455
+"id": 474
 },
 {
 "n": "Popravka prozora Sim Mont",
@@ -9117,7 +9497,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 456
+"id": 475
 },
 {
 "n": "Ranch Vukša",
@@ -9137,7 +9517,7 @@
 "kanal": "WhatsApp Business",
 "tura": 4,
 "subj": "",
-"id": 457
+"id": 476
 },
 {
 "n": "Ratković Izgradnja",
@@ -9157,7 +9537,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 458
+"id": 477
 },
 {
 "n": "SAX Building",
@@ -9177,7 +9557,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 459
+"id": 478
 },
 {
 "n": "Antić 22",
@@ -9197,7 +9577,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 460
+"id": 479
 },
 {
 "n": "Auto centar Banjo",
@@ -9217,7 +9597,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 461
+"id": 480
 },
 {
 "n": "Auto plac Petrović",
@@ -9237,7 +9617,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 462
+"id": 481
 },
 {
 "n": "3M Automobili",
@@ -9257,7 +9637,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 463
+"id": 482
 },
 {
 "n": "Best Auto",
@@ -9277,7 +9657,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 464
+"id": 483
 },
 {
 "n": "VD Auto Valjevo",
@@ -9297,7 +9677,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 465
+"id": 484
 },
 {
 "n": "Auto Simić Valjevo",
@@ -9317,7 +9697,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 466
+"id": 485
 },
 {
 "n": "Auto Centar Živković 014",
@@ -9337,7 +9717,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 467
+"id": 486
 },
 {
 "n": "DMV 242 automobile",
@@ -9357,7 +9737,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 468
+"id": 487
 },
 {
 "n": "Auto plac LN Cars",
@@ -9377,7 +9757,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 469
+"id": 488
 },
 {
 "n": "MAKO Furniture",
@@ -9397,7 +9777,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 470
+"id": 489
 },
 {
 "n": "Auto centar Kostić",
@@ -9417,7 +9797,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 471
+"id": 490
 },
 {
 "n": "A Mobile",
@@ -9437,7 +9817,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 472
+"id": 491
 },
 {
 "n": "MPP Auto 013",
@@ -9457,7 +9837,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 473
+"id": 492
 },
 {
 "n": "Bojke Automobili",
@@ -9477,7 +9857,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 474
+"id": 493
 },
 {
 "n": "Exotic Cars",
@@ -9497,7 +9877,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 475
+"id": 494
 },
 {
 "n": "Robi Automobili",
@@ -9517,7 +9897,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 476
+"id": 495
 },
 {
 "n": "Balkan Pan",
@@ -9537,7 +9917,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 477
+"id": 496
 },
 {
 "n": "Urošević Cars",
@@ -9557,7 +9937,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 478
+"id": 497
 },
 {
 "n": "BG MIX Automobili",
@@ -9577,7 +9957,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 479
+"id": 498
 },
 {
 "n": "Auto Kuća Royal",
@@ -9597,7 +9977,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 480
+"id": 499
 },
 {
 "n": "Fiba Auto",
@@ -9617,7 +9997,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 481
+"id": 500
 },
 {
 "n": "Auto centar Moćan In",
@@ -9637,7 +10017,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 482
+"id": 501
 },
 {
 "n": "Auto kuća Milenković",
@@ -9657,7 +10037,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 483
+"id": 502
 },
 {
 "n": "AutoStore Niš",
@@ -9677,7 +10057,7 @@
 "kanal": "WhatsApp",
 "tura": 4,
 "subj": "",
-"id": 484
+"id": 503
 },
 {
 "n": "JNR Landscaping & Lawn Care",
@@ -9697,7 +10077,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 485
+"id": 504
 },
 {
 "n": "Mr. Help",
@@ -9717,7 +10097,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 486
+"id": 505
 },
 {
 "n": "Big Mike's Handyman Service",
@@ -9737,7 +10117,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 487
+"id": 506
 },
 {
 "n": "Red Line Lawn Care",
@@ -9757,7 +10137,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 488
+"id": 507
 },
 {
 "n": "Musselman Tree Service",
@@ -9777,7 +10157,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 489
+"id": 508
 },
 {
 "n": "J.A.W Excavating & Tree Services",
@@ -9797,7 +10177,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 490
+"id": 509
 },
 {
 "n": "Jennifer Smith Cleaning Service",
@@ -9817,7 +10197,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 491
+"id": 510
 },
 {
 "n": "Wilson's Lawn Care",
@@ -9837,7 +10217,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 492
+"id": 511
 },
 {
 "n": "Dragonfly Cleaning Services",
@@ -9857,7 +10237,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 493
+"id": 512
 },
 {
 "n": "Tuttle's Cleaning Services",
@@ -9877,7 +10257,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 494
+"id": 513
 },
 {
 "n": "Jessica's Fresh Start Cleaning",
@@ -9897,7 +10277,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 495
+"id": 514
 },
 {
 "n": "Premier Junk & Trash Removal",
@@ -9917,7 +10297,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 496
+"id": 515
 },
 {
 "n": "Namaste Cleaning LLC",
@@ -9937,7 +10317,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 497
+"id": 516
 },
 {
 "n": "Thompson's Turf Lawn Care",
@@ -9957,7 +10337,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 498
+"id": 517
 },
 {
 "n": "KK Cleaners",
@@ -9977,7 +10357,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 499
+"id": 518
 },
 {
 "n": "A-1 Precision Shine",
@@ -9997,7 +10377,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 500
+"id": 519
 },
 {
 "n": "Redemption Lawncare",
@@ -10017,7 +10397,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 501
+"id": 520
 },
 {
 "n": "Cutting Edge Lawn Care",
@@ -10037,7 +10417,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 502
+"id": 521
 },
 {
 "n": "Bachelder's Landscaping",
@@ -10057,7 +10437,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 503
+"id": 522
 },
 {
 "n": "Weilage Well Drilling",
@@ -10077,7 +10457,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 504
+"id": 523
 },
 {
 "n": "Old Town Upholstery",
@@ -10097,7 +10477,7 @@
 "kanal": "Email",
 "tura": 4,
 "subj": "",
-"id": 505
+"id": 524
 },
 {
 "n": "Apartmani Rada",
@@ -10117,7 +10497,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 506
+"id": 525
 },
 {
 "n": "Apartmani Mihajlović",
@@ -10137,7 +10517,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 507
+"id": 526
 },
 {
 "n": "Sobe Mira",
@@ -10157,7 +10537,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 508
+"id": 527
 },
 {
 "n": "Apartmani Gluščević",
@@ -10177,7 +10557,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 509
+"id": 528
 },
 {
 "n": "Brvnara Gajevi",
@@ -10197,7 +10577,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 510
+"id": 529
 },
 {
 "n": "Vila Deniri",
@@ -10217,7 +10597,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 511
+"id": 530
 },
 {
 "n": "Vila Perišić",
@@ -10237,7 +10617,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 512
+"id": 531
 },
 {
 "n": "Kuća za odmor Ana",
@@ -10257,7 +10637,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 513
+"id": 532
 },
 {
 "n": "Planinska kuća Rabas",
@@ -10277,7 +10657,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 514
+"id": 533
 },
 {
 "n": "Brvnare Krstigora",
@@ -10297,7 +10677,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 515
+"id": 534
 },
 {
 "n": "Brvnara Mladenović",
@@ -10317,7 +10697,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 516
+"id": 535
 },
 {
 "n": "DivčiNova",
@@ -10337,7 +10717,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 517
+"id": 536
 },
 {
 "n": "Prika",
@@ -10357,7 +10737,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 518
+"id": 537
 },
 {
 "n": "Lux Brvnara Vilenjak",
@@ -10377,7 +10757,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 519
+"id": 538
 },
 {
 "n": "Žuti leptir apartmani",
@@ -10397,7 +10777,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 520
+"id": 539
 },
 {
 "n": "Apartmani Zlatibor Josić",
@@ -10417,7 +10797,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 521
+"id": 540
 },
 {
 "n": "Apartman Srebrna pahulja",
@@ -10437,7 +10817,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 522
+"id": 541
 },
 {
 "n": "Apartmani Kovačević MKM",
@@ -10457,7 +10837,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 523
+"id": 542
 },
 {
 "n": "Apartmani Nikolić (Banja Vrujci)",
@@ -10477,7 +10857,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 524
+"id": 543
 },
 {
 "n": "Apartmani Vila Lago",
@@ -10497,7 +10877,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 525
+"id": 544
 },
 {
 "n": "Vila Rujno",
@@ -10517,7 +10897,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 526
+"id": 545
 },
 {
 "n": "Vila wellness sa bazenom",
@@ -10537,7 +10917,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 527
+"id": 546
 },
 {
 "n": "Vila Vasić Lux",
@@ -10557,7 +10937,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 528
+"id": 547
 },
 {
 "n": "Vila Ema",
@@ -10577,7 +10957,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 529
+"id": 548
 },
 {
 "n": "Smeštaj Apartmani Mileki",
@@ -10597,7 +10977,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 530
+"id": 549
 },
 {
 "n": "Milojković rooms",
@@ -10617,7 +10997,7 @@
 "kanal": "Viber",
 "tura": 4,
 "subj": "",
-"id": 531
+"id": 550
 },
 {
 "n": "Kafana Zelengora",
@@ -10637,7 +11017,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 532
+"id": 551
 },
 {
 "n": "Mali Balkan",
@@ -10657,7 +11037,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 533
+"id": 552
 },
 {
 "n": "Lovački dom",
@@ -10677,7 +11057,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 534
+"id": 553
 },
 {
 "n": "Restoran Župan",
@@ -10697,7 +11077,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 535
+"id": 554
 },
 {
 "n": "DivčiBar",
@@ -10717,7 +11097,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 536
+"id": 555
 },
 {
 "n": "Etno selo Boškova voda",
@@ -10737,7 +11117,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 537
+"id": 556
 },
 {
 "n": "Exclusive NS",
@@ -10757,7 +11137,7 @@
 "kanal": "Instagram",
 "tura": 2,
 "subj": "",
-"id": 538
+"id": 557
 },
 {
 "n": "Central D",
@@ -10777,7 +11157,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 539
+"id": 558
 },
 {
 "n": "Zlatna dvorana",
@@ -10797,7 +11177,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 540
+"id": 559
 },
 {
 "n": "Markov konak",
@@ -10817,7 +11197,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 541
+"id": 560
 },
 {
 "n": "Restoran Stanković",
@@ -10837,7 +11217,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 542
+"id": 561
 },
 {
 "n": "Relax Time studio",
@@ -10857,7 +11237,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 543
+"id": 562
 },
 {
 "n": "Restoran Zaplet",
@@ -10877,7 +11257,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 544
+"id": 563
 },
 {
 "n": "Etno selo Gostoljublje",
@@ -10897,7 +11277,7 @@
 "kanal": "Mejl",
 "tura": 2,
 "subj": "Sajt za Etno selo Gostoljublje",
-"id": 545
+"id": 564
 },
 {
 "n": "Apartments Sunčani Vrhovi Konaci",
@@ -10917,7 +11297,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 546
+"id": 565
 },
 {
 "n": "Frizerski salon Ivaneja",
@@ -10937,7 +11317,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 547
+"id": 566
 },
 {
 "n": "Apartments Kop Konaci",
@@ -10957,7 +11337,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 548
+"id": 567
 },
 {
 "n": "Pizzeria Pecorino",
@@ -10977,7 +11357,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 549
+"id": 568
 },
 {
 "n": "Veličković Apartments",
@@ -10997,7 +11377,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 550
+"id": 569
 },
 {
 "n": "Stomatološka ordinacija Miletić",
@@ -11017,7 +11397,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 551
+"id": 570
 },
 {
 "n": "Apartmani Nikolić",
@@ -11037,7 +11417,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 552
+"id": 571
 },
 {
 "n": "Zlatibor apartmani centar",
@@ -11057,7 +11437,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 553
+"id": 572
 },
 {
 "n": "Vision apartmani",
@@ -11077,7 +11457,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 554
+"id": 573
 },
 {
 "n": "Drinska Bajka Apartmani",
@@ -11097,7 +11477,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 555
+"id": 574
 },
 {
 "n": "Apartmani Šumska staza",
@@ -11117,7 +11497,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 556
+"id": 575
 },
 {
 "n": "Barbershop Razor",
@@ -11137,7 +11517,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 557
+"id": 576
 },
 {
 "n": "Belvedere Hills Apartments & Spa",
@@ -11157,7 +11537,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 558
+"id": 577
 },
 {
 "n": "Muški frizer Igor",
@@ -11177,7 +11557,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 559
+"id": 578
 },
 {
 "n": "Apartmani Ivanović",
@@ -11197,7 +11577,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 560
+"id": 579
 },
 {
 "n": "Brvnare Vrdnik",
@@ -11217,7 +11597,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 561
+"id": 580
 },
 {
 "n": "Sunset Apartman",
@@ -11237,7 +11617,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 562
+"id": 581
 },
 {
 "n": "Silhouette Beauty Studio",
@@ -11257,7 +11637,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 563
+"id": 582
 },
 {
 "n": "Studio Cacao",
@@ -11277,7 +11657,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 564
+"id": 583
 },
 {
 "n": "Apartmani Kula",
@@ -11297,7 +11677,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 565
+"id": 584
 },
 {
 "n": "Maja Apartments",
@@ -11317,7 +11697,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 566
+"id": 585
 },
 {
 "n": "Apartmani Sarić",
@@ -11337,7 +11717,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 567
+"id": 586
 },
 {
 "n": "Dental Centar Stanković",
@@ -11357,7 +11737,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 568
+"id": 587
 },
 {
 "n": "Kozmetički salon Goga",
@@ -11377,7 +11757,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 569
+"id": 588
 },
 {
 "n": "Holiday Salon Lepote",
@@ -11397,7 +11777,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 570
+"id": 589
 },
 {
 "n": "Teretana Park (Zatvoreni bazeni)",
@@ -11417,7 +11797,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 571
+"id": 590
 },
 {
 "n": "Teretana Zlatan",
@@ -11437,7 +11817,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 572
+"id": 591
 },
 {
 "n": "Tanasijević Dental Clinic",
@@ -11457,7 +11837,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 573
+"id": 592
 },
 {
 "n": "Borovi Apartmani",
@@ -11477,7 +11857,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 574
+"id": 593
 },
 {
 "n": "Kozmetički salon Šarm",
@@ -11497,7 +11877,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 575
+"id": 594
 },
 {
 "n": "Zubni lekar dr Kalaba",
@@ -11517,7 +11897,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 576
+"id": 595
 },
 {
 "n": "Salon Papillon (Anita Simić)",
@@ -11537,7 +11917,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 577
+"id": 596
 },
 {
 "n": "Apartmani Borova Iglica",
@@ -11557,7 +11937,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 578
+"id": 597
 },
 {
 "n": "Apartments Đina",
@@ -11577,7 +11957,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 579
+"id": 598
 },
 {
 "n": "Jaca Style",
@@ -11597,7 +11977,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 580
+"id": 599
 },
 {
 "n": "Frizerski salon Zeka i Mira",
@@ -11617,7 +11997,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 581
+"id": 600
 },
 {
 "n": "Fitness One",
@@ -11637,7 +12017,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 582
+"id": 601
 },
 {
 "n": "Sirmium Dent",
@@ -11657,7 +12037,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 583
+"id": 602
 },
 {
 "n": "Restoran Avlija",
@@ -11677,7 +12057,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 584
+"id": 603
 },
 {
 "n": "Quintessa Luxury Salon",
@@ -11697,7 +12077,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 585
+"id": 604
 },
 {
 "n": "Sixty Barbershop",
@@ -11717,7 +12097,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 586
+"id": 605
 },
 {
 "n": "Auto servis Slavković",
@@ -11737,7 +12117,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 587
+"id": 606
 },
 {
 "n": "Kozmetički centar Aria",
@@ -11757,7 +12137,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 588
+"id": 607
 },
 {
 "n": "Beauty Centar Ona",
@@ -11777,7 +12157,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 589
+"id": 608
 },
 {
 "n": "Frizerski salon Galar",
@@ -11797,7 +12177,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 590
+"id": 609
 },
 {
 "n": "Le Salon Deluxe",
@@ -11817,7 +12197,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 591
+"id": 610
 },
 {
 "n": "Studio lepote Anđela",
@@ -11837,7 +12217,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 592
+"id": 611
 },
 {
 "n": "Crystal Studio Central",
@@ -11857,7 +12237,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 593
+"id": 612
 },
 {
 "n": "Cvećara DeceAA",
@@ -11877,7 +12257,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 594
+"id": 613
 },
 {
 "n": "Hram 032",
@@ -11897,7 +12277,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 595
+"id": 614
 },
 {
 "n": "Kozmetički salon Bellezza",
@@ -11917,7 +12297,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 596
+"id": 615
 },
 {
 "n": "Almari Beauty",
@@ -11937,7 +12317,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 597
+"id": 616
 },
 {
 "n": "Martin Hair Studio",
@@ -11957,7 +12337,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 598
+"id": 617
 },
 {
 "n": "Tara Apartmani",
@@ -11977,7 +12357,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 599
+"id": 618
 },
 {
 "n": "Tara3M Sobe i Apartmani",
@@ -11997,7 +12377,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 600
+"id": 619
 },
 {
 "n": "Frizerski salon Love 3",
@@ -12017,7 +12397,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 601
+"id": 620
 },
 {
 "n": "Restoran Potkovica",
@@ -12037,7 +12417,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 602
+"id": 621
 },
 {
 "n": "Salon lepote Mimi Hair",
@@ -12057,7 +12437,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 603
+"id": 622
 },
 {
 "n": "NB Auto Servis",
@@ -12077,7 +12457,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 604
+"id": 623
 },
 {
 "n": "Frizeraj",
@@ -12097,7 +12477,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 605
+"id": 624
 },
 {
 "n": "Autoservis Rakić",
@@ -12117,7 +12497,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 606
+"id": 625
 },
 {
 "n": "Sienna Beauty Concept",
@@ -12137,7 +12517,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 607
+"id": 626
 },
 {
 "n": "Kozmetički salon Juvena",
@@ -12157,7 +12537,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 608
+"id": 627
 },
 {
 "n": "Gora Apartments",
@@ -12177,7 +12557,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 609
+"id": 628
 },
 {
 "n": "Luxury Studio Valjevo",
@@ -12197,7 +12577,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 610
+"id": 629
 },
 {
 "n": "Mega Gym",
@@ -12217,7 +12597,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 611
+"id": 630
 },
 {
 "n": "Stomatološka ordinacija Jovančević",
@@ -12237,7 +12617,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 612
+"id": 631
 },
 {
 "n": "PizzaHub Kraljevo",
@@ -12257,7 +12637,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 613
+"id": 632
 },
 {
 "n": "Dental Centar Purić",
@@ -12277,7 +12657,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 614
+"id": 633
 },
 {
 "n": "Apartman Lepi Jova",
@@ -12297,7 +12677,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 615
+"id": 634
 },
 {
 "n": "Apartmani Nevena",
@@ -12317,7 +12697,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 616
+"id": 635
 },
 {
 "n": "Beauty centar Energy",
@@ -12337,7 +12717,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 617
+"id": 636
 },
 {
 "n": "Derma Vita Beauty Concept",
@@ -12357,7 +12737,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 618
+"id": 637
 },
 {
 "n": "Vulkanizer Whiskas",
@@ -12377,7 +12757,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 619
+"id": 638
 },
 {
 "n": "Beauty Time",
@@ -12397,7 +12777,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 620
+"id": 639
 },
 {
 "n": "Auto Servis Lukić",
@@ -12417,7 +12797,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 621
+"id": 640
 },
 {
 "n": "Auto servis Mirović",
@@ -12437,7 +12817,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 622
+"id": 641
 },
 {
 "n": "Guest House on Mountain Tara",
@@ -12457,7 +12837,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 623
+"id": 642
 },
 {
 "n": "Brick Apartment",
@@ -12477,7 +12857,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 624
+"id": 643
 },
 {
 "n": "Dental Aleksandar Đorđević",
@@ -12497,7 +12877,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 625
+"id": 644
 },
 {
 "n": "Stone Gym",
@@ -12517,7 +12897,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 626
+"id": 645
 },
 {
 "n": "Salon Celebrity Lauren",
@@ -12537,7 +12917,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 627
+"id": 646
 },
 {
 "n": "Kozmetički salon Jelena",
@@ -12557,7 +12937,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 628
+"id": 647
 },
 {
 "n": "Cvećara Orhideja",
@@ -12577,7 +12957,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 629
+"id": 648
 },
 {
 "n": "Dejana Beauty",
@@ -12597,7 +12977,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 630
+"id": 649
 },
 {
 "n": "Kozmetički studio Violeta Nails & Lashes",
@@ -12617,7 +12997,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 631
+"id": 650
 },
 {
 "n": "Milenković gradnja",
@@ -12637,7 +13017,7 @@
 "kanal": "Mejl",
 "tura": 2,
 "subj": "Sajt za Milenković gradnja",
-"id": 632
+"id": 651
 },
 {
 "n": "Blade frizerski studio",
@@ -12657,7 +13037,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 633
+"id": 652
 },
 {
 "n": "Auto servis Stepić",
@@ -12677,7 +13057,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 634
+"id": 653
 },
 {
 "n": "Restoran Golden View",
@@ -12697,7 +13077,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 635
+"id": 654
 },
 {
 "n": "Apartmani Zapis",
@@ -12717,7 +13097,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 636
+"id": 655
 },
 {
 "n": "ID Concept nameštaj po meri",
@@ -12737,7 +13117,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 637
+"id": 656
 },
 {
 "n": "Viva Glow Studio",
@@ -12757,7 +13137,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 638
+"id": 657
 },
 {
 "n": "Banquet Hall Stella",
@@ -12777,7 +13157,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 639
+"id": 658
 },
 {
 "n": "Auto servis Mijailović",
@@ -12797,7 +13177,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 640
+"id": 659
 },
 {
 "n": "Kozmetički salon Bella D",
@@ -12817,7 +13197,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 641
+"id": 660
 },
 {
 "n": "Muški frizerski salon Casanova",
@@ -12837,7 +13217,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 642
+"id": 661
 },
 {
 "n": "Owell Beauty Studio",
@@ -12857,7 +13237,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 643
+"id": 662
 },
 {
 "n": "Stamenković kuhinje",
@@ -12877,7 +13257,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 644
+"id": 663
 },
 {
 "n": "Stomatološka ordinacija Novaković",
@@ -12897,7 +13277,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 645
+"id": 664
 },
 {
 "n": "Frizerski salon Merlin",
@@ -12917,7 +13297,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 646
+"id": 665
 },
 {
 "n": "Kozmetički salon Maj Tač",
@@ -12937,7 +13317,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 647
+"id": 666
 },
 {
 "n": "Omega Apartments",
@@ -12957,7 +13337,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 648
+"id": 667
 },
 {
 "n": "Dental studio SD",
@@ -12977,7 +13357,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 649
+"id": 668
 },
 {
 "n": "Natural beauty lab",
@@ -12997,7 +13377,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 650
+"id": 669
 },
 {
 "n": "AS Apartmani",
@@ -13017,7 +13397,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 651
+"id": 670
 },
 {
 "n": "Maja Dental Care",
@@ -13037,7 +13417,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 652
+"id": 671
 },
 {
 "n": "Eurostil nameštaj",
@@ -13057,7 +13437,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 653
+"id": 672
 },
 {
 "n": "Auto servis PAJA",
@@ -13077,7 +13457,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 654
+"id": 673
 },
 {
 "n": "Beauty Star SN",
@@ -13097,7 +13477,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 655
+"id": 674
 },
 {
 "n": "Kozmetički salon Marijana R",
@@ -13117,7 +13497,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 656
+"id": 675
 },
 {
 "n": "Auto Servis Tanasković",
@@ -13137,7 +13517,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 657
+"id": 676
 },
 {
 "n": "START Trening Centar",
@@ -13157,7 +13537,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 658
+"id": 677
 },
 {
 "n": "Studio lepote Lady IN",
@@ -13177,7 +13557,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 659
+"id": 678
 },
 {
 "n": "Beauty room Vrčin",
@@ -13197,7 +13577,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 660
+"id": 679
 },
 {
 "n": "Auto servis Roksandić",
@@ -13217,7 +13597,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 661
+"id": 680
 },
 {
 "n": "Vial NR",
@@ -13237,7 +13617,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 662
+"id": 681
 },
 {
 "n": "Aleksandar Gradnja",
@@ -13257,7 +13637,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 663
+"id": 682
 },
 {
 "n": "Servis Radojević",
@@ -13277,7 +13657,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 664
+"id": 683
 },
 {
 "n": "Samson Studio",
@@ -13297,7 +13677,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 665
+"id": 684
 },
 {
 "n": "Tip Top nameštaj po meri",
@@ -13317,7 +13697,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 666
+"id": 685
 },
 {
 "n": "SIEGELN PVC stolarija",
@@ -13337,7 +13717,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 667
+"id": 686
 },
 {
 "n": "Fitnes Centar Nivo Gym",
@@ -13357,7 +13737,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 668
+"id": 687
 },
 {
 "n": "Lucky Barber",
@@ -13377,7 +13757,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 669
+"id": 688
 },
 {
 "n": "Smeštaj Biba",
@@ -13397,7 +13777,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 670
+"id": 689
 },
 {
 "n": "Avenija Gradnja",
@@ -13417,7 +13797,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 671
+"id": 690
 },
 {
 "n": "Salon Jami",
@@ -13437,7 +13817,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 672
+"id": 691
 },
 {
 "n": "Altabo Beauty",
@@ -13457,7 +13837,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 673
+"id": 692
 },
 {
 "n": "Enjoy in beauty",
@@ -13477,7 +13857,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 674
+"id": 693
 },
 {
 "n": "Auto servis i šlep Milošević",
@@ -13497,7 +13877,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 675
+"id": 694
 },
 {
 "n": "Car Clinic Tomić",
@@ -13517,7 +13897,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 676
+"id": 695
 },
 {
 "n": "Doll event",
@@ -13537,7 +13917,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 677
+"id": 696
 },
 {
 "n": "Make Muscles 24/7",
@@ -13557,7 +13937,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 678
+"id": 697
 },
 {
 "n": "Face care and beauty",
@@ -13577,7 +13957,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 679
+"id": 698
 },
 {
 "n": "Foto Bogićević",
@@ -13597,7 +13977,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 680
+"id": 699
 },
 {
 "n": "Foto Studio Medenica",
@@ -13617,7 +13997,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 681
+"id": 700
 },
 {
 "n": "Kozmetički salon Bebe",
@@ -13637,7 +14017,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 682
+"id": 701
 },
 {
 "n": "Vila Fruškica",
@@ -13657,7 +14037,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 683
+"id": 702
 },
 {
 "n": "MM Haircut Waves",
@@ -13677,7 +14057,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 684
+"id": 703
 },
 {
 "n": "Mirjana Hair & Cut Studio",
@@ -13697,7 +14077,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 685
+"id": 704
 },
 {
 "n": "LaDerm",
@@ -13717,7 +14097,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 686
+"id": 705
 },
 {
 "n": "Kalman NS košuljice",
@@ -13737,7 +14117,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 687
+"id": 706
 },
 {
 "n": "Buket cvetni studio",
@@ -13757,7 +14137,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 688
+"id": 707
 },
 {
 "n": "Magic salon lepote",
@@ -13777,7 +14157,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 689
+"id": 708
 },
 {
 "n": "Hair by Iki",
@@ -13797,7 +14177,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 690
+"id": 709
 },
 {
 "n": "Nemit nameštaj po meri",
@@ -13817,7 +14197,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 691
+"id": 710
 },
 {
 "n": "Celestial Beauty",
@@ -13837,7 +14217,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 692
+"id": 711
 },
 {
 "n": "MS Dental Studio",
@@ -13857,7 +14237,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 693
+"id": 712
 },
 {
 "n": "Goldi kozmetički salon",
@@ -13877,7 +14257,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 694
+"id": 713
 },
 {
 "n": "Vulkanizer Dejan Skala",
@@ -13897,7 +14277,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 695
+"id": 714
 },
 {
 "n": "Muški frizerski salon Jasmina",
@@ -13917,7 +14297,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 696
+"id": 715
 },
 {
 "n": "Mila beauty centar",
@@ -13937,7 +14317,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 697
+"id": 716
 },
 {
 "n": "Studio Body",
@@ -13957,7 +14337,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 698
+"id": 717
 },
 {
 "n": "EXTOL stolarija",
@@ -13977,7 +14357,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 699
+"id": 718
 },
 {
 "n": "LDN Glow Room",
@@ -13997,7 +14377,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 700
+"id": 719
 },
 {
 "n": "Bloom SM studio",
@@ -14017,7 +14397,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 701
+"id": 720
 },
 {
 "n": "Salon lepote Senka Moćan",
@@ -14037,7 +14417,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 702
+"id": 721
 },
 {
 "n": "Lux Al Mont stolarija",
@@ -14057,7 +14437,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 703
+"id": 722
 },
 {
 "n": "Teretana Park",
@@ -14077,7 +14457,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 704
+"id": 723
 },
 {
 "n": "Barber shop Gentleman 1",
@@ -14097,7 +14477,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 705
+"id": 724
 },
 {
 "n": "Queen Beauty by Anastasia",
@@ -14117,7 +14497,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 706
+"id": 725
 },
 {
 "n": "Kozmetički salon Madam Ok",
@@ -14137,7 +14517,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 707
+"id": 726
 },
 {
 "n": "Pino Dorado nameštaj po meri",
@@ -14157,7 +14537,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 708
+"id": 727
 },
 {
 "n": "NeXtgen beauty studio",
@@ -14177,7 +14557,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 709
+"id": 728
 },
 {
 "n": "Frizerski salon Dream Cut",
@@ -14197,7 +14577,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 710
+"id": 729
 },
 {
 "n": "Urban Cut",
@@ -14217,7 +14597,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 711
+"id": 730
 },
 {
 "n": "Infinity Beauty Studio",
@@ -14237,7 +14617,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 712
+"id": 731
 },
 {
 "n": "Infinity Beauty House SM",
@@ -14257,7 +14637,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 713
+"id": 732
 },
 {
 "n": "New Look",
@@ -14277,7 +14657,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 714
+"id": 733
 },
 {
 "n": "Glumac Dent",
@@ -14297,7 +14677,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 715
+"id": 734
 },
 {
 "n": "Beauty room Bulevar",
@@ -14317,7 +14697,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 716
+"id": 735
 },
 {
 "n": "Portal Šabac PVC stolarija",
@@ -14337,7 +14717,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 717
+"id": 736
 },
 {
 "n": "Opulent Beauty Lounge",
@@ -14357,7 +14737,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 718
+"id": 737
 },
 {
 "n": "Frizerski salon Šizerka",
@@ -14377,7 +14757,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 719
+"id": 738
 },
 {
 "n": "Alekstyle nameštaj po meri",
@@ -14397,7 +14777,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 720
+"id": 739
 },
 {
 "n": "Frizerski salon Danijela",
@@ -14417,7 +14797,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 721
+"id": 740
 },
 {
 "n": "Beauty bar kozmetički studio",
@@ -14437,7 +14817,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 722
+"id": 741
 },
 {
 "n": "Wolf Gym",
@@ -14457,7 +14837,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 723
+"id": 742
 },
 {
 "n": "BeautyStudio AS",
@@ -14477,7 +14857,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 724
+"id": 743
 },
 {
 "n": "Mikron nameštaj",
@@ -14497,7 +14877,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 725
+"id": 744
 },
 {
 "n": "Beauty house J&O",
@@ -14517,7 +14897,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 726
+"id": 745
 },
 {
 "n": "Euro ND PVC ALU stolarija",
@@ -14537,7 +14917,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 727
+"id": 746
 },
 {
 "n": "Studio NN",
@@ -14557,7 +14937,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 728
+"id": 747
 },
 {
 "n": "Lola Beauty Room",
@@ -14577,7 +14957,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 729
+"id": 748
 },
 {
 "n": "Plakar in doo",
@@ -14597,7 +14977,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 730
+"id": 749
 },
 {
 "n": "Stolarija Čačak",
@@ -14617,7 +14997,7 @@
 "kanal": "",
 "tura": 0,
 "subj": "",
-"id": 731
+"id": 750
 },
 {
 "n": "Foto studio Moments",
@@ -14637,7 +15017,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 732
+"id": 751
 },
 {
 "n": "Senka beauty studio",
@@ -14657,7 +15037,7 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 733
+"id": 752
 },
 {
 "n": "Frizerski salon Saša",
@@ -14677,6 +15057,6 @@
 "kanal": "WhatsApp",
 "tura": 3,
 "subj": "",
-"id": 734
+"id": 753
 }
 ]
