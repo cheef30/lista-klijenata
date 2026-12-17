@@ -152,3 +152,4 @@ apartmani Čačak (bez sajta)
 apartmani Prijepolje (bez sajta)
 apartmani Kladovo, Donji Milanovac, Ivanjica, Ovčar banja, Bela Crkva, Lukovska, Prolom, Užice, Kraljevo, Kragujevac, Subotica (bez sajta)
 apartmani Niš, Novi Sad, Kragujevac, Novi Pazar, Vranje (bez sajta)
+apartmani Čačak, Kruševac, Zrenjanin (bez sajta) 17.12
