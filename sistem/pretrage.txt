@@ -154,3 +154,4 @@ apartmani Kladovo, Donji Milanovac, Ivanjica, Ovčar banja, Bela Crkva, Lukovska
 apartmani Niš, Novi Sad, Kragujevac, Novi Pazar, Vranje (bez sajta)
 apartmani Čačak, Kruševac, Zrenjanin (bez sajta) 17.12
 apartmani Valjevo, Sombor, Smederevo, Vršac (bez sajta) 17.12
+izdavanje apartmana Šabac, Banja Koviljača, Loznica, Leskovac, Požarevac, Pančevo (bez sajta) 18.12
