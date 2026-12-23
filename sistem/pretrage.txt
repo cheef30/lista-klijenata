@@ -156,3 +156,4 @@ apartmani Čačak, Kruševac, Zrenjanin (bez sajta) 17.12
 apartmani Valjevo, Sombor, Smederevo, Vršac (bez sajta) 17.12
 izdavanje apartmana Šabac, Banja Koviljača, Loznica, Leskovac, Požarevac, Pančevo (bez sajta) 18.12
 izdavanje apartmana Sremska Mitrovica, Kikinda, Paraćin, Zaječar, Gornji Milanovac, Negotin (bez sajta) 22.12
+izdavanje apartmana Knjaževac, Ćuprija, Prokuplje; privatni smeštaj Kraljevo, Subotica (bez sajta) 23.12
